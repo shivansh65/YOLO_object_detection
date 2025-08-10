@@ -1,0 +1,13 @@
+# Ignore dataset and output folders
+aquarium_dataset/
+runs/
+
+# Ignore Conda environment and Python cache
+__pycache__/
+*.pyc
+.venv/
+env/
+yolo_env/
+
+# Ignore macOS-specific files
+.DS_Store
